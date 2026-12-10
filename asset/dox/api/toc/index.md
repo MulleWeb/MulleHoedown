@@ -215,7 +215,7 @@ int   main( void)
 
 ## 7. Dependencies
 
-- MulleFoundationBase (amalgamates the Foundation projects used by the Objective-C parts; brings in mulle-objc-runtime and mulle-c11 transitively)
+- MulleFoundationBase (amalgamates the Foundation projects used by the Objective-C parts; brings in mulle-objc-runtime and mulle-c11 transitively). Required version range: >= 0.31.0 and < 0.32.0 (see src/reflect/_MulleHoedown-versioncheck.h).
 - mulle-objc-list (used at build/runtime for XCTest-like metadata)
 
 
