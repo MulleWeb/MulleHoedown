@@ -1,3 +1,12 @@
+### 0.6.1
+
+
+
+
+
+
+* Correct the mulle-sde links in the README "Add" and "Install with mulle-sde" sections to use https://mulle-sde.github.io/ instead of the bare github.com/mulle-sde path.
+
 ## 0.6.0
 
 

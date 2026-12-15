@@ -59,7 +59,7 @@
  * hoedownedStringWithHTMLFlags:extensions:tocIndent: methods.
  */
 
-#define MULLE_HOEDOWN_VERSION ((0UL << 20) | (6 << 8) | 0)
+#define MULLE_HOEDOWN_VERSION ((0UL << 20) | (6 << 8) | 1)
 
 
 #ifdef __has_include

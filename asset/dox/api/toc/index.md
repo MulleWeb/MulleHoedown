@@ -57,7 +57,7 @@
 ### 3.3. [src/MulleHoedown.h]
 
 - Umbrella header that imports "import.h", "NSData+MulleHoedown.h", "NSString+MulleHoedown.h".
-- Macro MULLE_HOEDOWN_VERSION: (0.6.0) encoded as ((major << 20) | (minor << 8) | revision).
+- Macro MULLE_HOEDOWN_VERSION: (0.6.1) encoded as ((major << 20) | (minor << 8) | revision).
 - Include this header (or the two category headers) for the Objective-C API.
 - Important: wraps hoedown 3.0.1, a pre-CommonMark Markdown parser; NOT CommonMark or GitHub Flavored Markdown compliant. Output may differ from reference implementations (emphasis, intraword underscores, list syntax, link destinations, HTML blocks).
 - Default extensions: tables, fenced code, footnotes, autolinks, strikethrough (~~ and ~), underline, highlight, quote, superscript, math, emoji, no intra-word emphasis and space-required headers. The HTML renderer additionally supports GFM task lists.
